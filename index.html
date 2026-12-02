@@ -10,13 +10,14 @@
 <title>Navodaya Vocabulary — English to Hindi Words &amp; Definitions</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Atkinson+Hyperlegible:wght@400;700&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Atkinson+Hyperlegible:wght@400;700&family=Kalam:wght@300;400;700&family=Laila:wght@500;600;700&display=swap" rel="stylesheet" />
 <style>
 :root{
   --sans:"Baloo 2","Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
   --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
   --hand:"Caveat","Patrick Hand",cursive;
   --hand-hi:"Kalam","Patrick Hand",cursive;
+  --laila:"Laila","Caveat",cursive;
   --ground:#FDFBF6; --surface:#FFFFFF; --soft:#F7F1E1;
   --ink:#2A1B0C; --muted:#7A5C33; --line:#E7D9BC; --line-strong:#CDB488;
   --accent:#CE8A1D; --accent-hover:#B97A12; --accent-deep:#9C6206; --amber:#D97E06;
@@ -28,6 +29,8 @@
   --cream-pill:#F3E3BC; --pill-ink:#2A1B0C;
   --shadow:0 1px 2px rgba(58,35,10,.08),0 10px 24px rgba(58,35,10,.10);
   --inshort-bg:#FBF0D2;
+  --hiw-bg:#2A1B0C; --hiw-text:#FFF7E0; --hiw-step-bg:rgba(255,247,224,.09); --hiw-step-border:rgba(255,247,224,.34);
+  --badge-bg:#E8A33D; --badge-ink:#2A1B0C;
   --wotd-accent:#9C6206;
   --board-border:rgba(42,27,12,.4); --board-fill:rgba(42,27,12,.05); --board-fill-hover:rgba(42,27,12,.12);
   --board-chip-bg:rgba(42,27,12,.06); --board-chip-border:rgba(42,27,12,.3); --board-today-border:rgba(42,27,12,.4);
@@ -50,6 +53,8 @@ html[data-theme="night"]{
   --cream-pill:#F3E3BC; --pill-ink:#2A1B0C;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 24px rgba(0,0,0,.35);
   --inshort-bg:#40300F;
+  --hiw-bg:#0E0803; --hiw-text:#FFF7E0; --hiw-step-bg:rgba(255,247,224,.10); --hiw-step-border:rgba(255,247,224,.30);
+  --badge-bg:#E8A33D; --badge-ink:#2A1B0C;
   --wotd-accent:#FFE9A8;
   --board-border:rgba(255,247,224,.55); --board-fill:rgba(255,247,224,.12); --board-fill-hover:rgba(255,247,224,.24);
   --board-chip-bg:rgba(255,247,224,.14); --board-chip-border:rgba(255,247,224,.35); --board-today-border:rgba(255,247,224,.45);
@@ -208,52 +213,55 @@ html[data-theme="night"] .theme-toggle .ic-moon{display:none}
 /* definition cards — reference layout */
 .defgrid{grid-template-columns:1fr;max-width:920px;margin-left:auto;margin-right:auto}
 .defcard{border-radius:20px;padding:22px;position:relative}
-.def-top{display:flex;gap:20px;align-items:flex-start}
-.def-main{flex:1 1 54%;min-width:0}
-.def-media{flex:1 1 46%;min-width:0;max-width:440px;width:100%}
-.def-media .diagram-img{max-width:none;margin:0 0 10px}
-.def-media .diagram{max-width:none;margin:0}
 .def-title-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .def-title-row .ic{width:27px;height:27px;color:var(--green);flex:0 0 auto}
 .defcard h3{font-family:var(--sans);font-weight:800;font-size:29px;color:var(--navy-deep);margin:0}
 .def-title-row .subj{margin:0 0 0 auto}
 .gold-rule{width:64px;height:3px;border-radius:2px;background:var(--accent);margin:10px 0 12px}
-.defcard .hi{color:var(--muted)}
-.inshort{background:var(--inshort-bg);border:1px solid var(--line-strong);border-radius:12px;padding:12px 14px;margin-top:12px}
-.inshort .lab{color:var(--accent);font-weight:800;display:inline-flex;align-items:center;gap:6px;margin-right:6px}
-.inshort .lab .ic{width:18px;height:18px;color:var(--green)}
-.def-block{margin-top:18px;border-top:1px solid var(--line);padding-top:14px;position:relative}
-.def-block h4{font-family:var(--sans);font-weight:800;font-size:20px;color:var(--navy-deep);margin:0 0 12px;display:flex;align-items:center;gap:9px}
-.def-block h4 .ic{color:var(--accent);width:23px;height:23px}
-.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--board);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--flow-inset)}
-.flow-item{display:inline-flex;align-items:center;gap:8px;max-width:100%}
-.step{display:inline-flex;align-items:center;gap:8px;max-width:100%;background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;padding:4px 14px 4px 4px;font-weight:600;font-size:clamp(13.5px,3.6vw,15.5px);line-height:1.35;box-shadow:var(--step-shadow)}
-.step-num{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--pill-ink);font-size:13px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;line-height:1}
-.flow .arrow{color:var(--accent-deep);font-size:17px;font-weight:800;flex:0 0 auto;line-height:1}
-.notes-row{display:flex;gap:18px;align-items:flex-start;justify-content:flex-end}
-.notes{list-style:none;margin:0;padding:0;display:grid;gap:9px;flex:1 1 auto}
-.notes li{display:flex;gap:10px;align-items:flex-start}
-.tick{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#7FB069;display:inline-flex;align-items:center;justify-content:center;margin-top:2px}
-.tick svg{width:12px;height:12px;color:#1D1207}
-.sticky{flex:0 0 auto;background:var(--cream-pill);color:#4A3319;font-family:var(--hand);font-weight:700;font-size:23px;line-height:1.25;padding:16px 16px 14px;border-radius:6px;transform:rotate(2deg);box-shadow:0 8px 18px rgba(0,0,0,.4);max-width:225px;position:relative;margin-top:10px}
-.sticky::before{content:"";position:absolute;top:-9px;left:50%;transform:translateX(-50%) rotate(-2deg);width:64px;height:18px;background:rgba(232,163,61,.5);border-radius:2px}
-.sprig{position:absolute;right:6px;top:8px;width:34px;height:34px;color:#5F7D3A;opacity:.55;pointer-events:none}
+.defcard .hi{color:var(--muted);font-size:calc(16.5px * var(--fit,1));line-height:1.5}
+/* One panel under the definition: LEFT = How It Works dark board (vertical
+   steps, gold badges, down arrows, step text in Laila); RIGHT = Quick Notes
+   square sticky note (label on the tape) with the In Short square below it.
+   --fit is set per card in JS: longer content shrinks every font in the
+   card so definition + board + both squares stay inside one panel. */
+.panel{display:flex;gap:14px;align-items:flex-start;margin-top:16px}
+.hiw{flex:1 1 auto;min-width:0;background:var(--hiw-bg);color:var(--hiw-text);border-radius:14px;padding:14px 14px 16px;box-shadow:var(--shadow)}
+.hiw h4{font-family:var(--sans);font-weight:800;font-size:17.5px;color:var(--hiw-text);margin:0 0 12px;display:flex;align-items:center;gap:8px}
+.hiw h4 .ic{color:var(--badge-bg);width:21px;height:21px;flex:0 0 auto}
+.vflow{display:flex;flex-direction:column}
+.vstep{display:flex;align-items:center;gap:9px;background:var(--hiw-step-bg);border:1px solid var(--hiw-step-border);border-radius:12px;padding:7px 11px 7px 7px}
+.step-num{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--badge-bg);color:var(--badge-ink);font-size:13px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;line-height:1}
+.step-text{font-family:var(--laila);font-weight:600;font-size:calc(15.5px * var(--fit,1));line-height:1.32}
+.varrow{align-self:center;color:var(--badge-bg);font-size:15px;font-weight:800;line-height:1;padding:4px 0}
+.side{flex:0 0 204px;display:flex;flex-direction:column;gap:14px}
+.qn{position:relative;aspect-ratio:1/1;margin-top:9px;background:var(--cream-pill);color:#4A3319;border-radius:6px;box-shadow:0 10px 20px rgba(58,35,10,.30);transform:rotate(-2deg) translateY(-3px);display:flex;align-items:center;justify-content:center;padding:20px 14px 12px}
+.qn-tape{position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(1.5deg);background:rgba(232,163,61,.55);color:#5B3A08;font-size:8.5px;font-weight:800;letter-spacing:.13em;padding:4px 9px 3px;border-radius:2px;white-space:nowrap;box-shadow:0 1px 2px rgba(58,35,10,.15)}
+.qn-text{font-family:var(--hand);font-weight:700;font-size:calc(20px * var(--fit,1));line-height:1.22;text-align:center;margin:0}
+.inshort2{aspect-ratio:1/1;background:var(--inshort-bg);border:1px solid var(--line-strong);border-radius:12px;padding:12px 13px}
+.inshort2 .lab{display:block;font-size:9.5px;font-weight:800;letter-spacing:.16em;color:var(--accent-deep);margin-bottom:5px}
+.inshort2 p{margin:0;font-size:calc(11.5px * var(--fit,1));line-height:1.5}
 @media (max-width:760px){
-  .def-top{flex-direction:column}
-  .def-media{max-width:none}
-  .notes-row{flex-direction:column}
-  .sticky{max-width:250px;align-self:flex-end}
+  /* Definition panel on phone: board left, squares right — same one-panel
+     layout as desktop, just narrower; fonts scale down via --fit. */
+  .defcard{padding:18px 16px}
+  .panel{gap:10px;margin-top:14px}
+  .side{flex:0 0 43%}
+  .hiw{padding:12px 10px 14px;border-radius:12px}
+  .hiw h4{font-size:15.5px;margin-bottom:10px}
+  .hiw h4 .ic{width:19px;height:19px}
+  .vstep{gap:7px;padding:6px 8px 6px 6px;border-radius:10px}
+  .step-num{width:21px;height:21px;font-size:12px}
+  .step-text{font-size:calc(13.5px * var(--fit,1))}
+  .varrow{font-size:14px;padding:3px 0}
+  .qn{padding:18px 10px 10px}
+  .qn-text{font-size:calc(17.5px * var(--fit,1))}
+  .inshort2{padding:10px 11px;border-radius:10px}
   .mascot{width:40px;height:40px}
   .nv-circle{width:40px;height:40px;font-size:14px}
   .theme-toggle{width:34px;height:34px}
   .theme-toggle .ic{width:17px;height:17px}
   .headline{font-size:10.5px;letter-spacing:.07em}
   .brand-circles{gap:8px}
-  /* How It Works: vertical stack on phone — full-width steps, centered down-arrow between them */
-  .flow{flex-direction:column;flex-wrap:nowrap;align-items:stretch;padding:14px}
-  .flow-item{flex-direction:column;align-items:stretch;gap:6px}
-  .flow-item .step{width:100%;border-radius:14px;padding:7px 12px 7px 6px}
-  .flow-item .arrow{align-self:center;transform:rotate(90deg);font-size:18px}
 }
 @media (max-width:380px){
   .mascot{width:36px;height:36px}
@@ -577,20 +585,28 @@ html[data-theme="night"] .theme-toggle .ic-moon{display:none}
   function defCard(d){
     var stepList = d.steps || [];
     var steps = stepList.map(function(s, i){
-      var arrow = i < stepList.length - 1 ? '<span class="arrow" aria-hidden="true">&#8594;</span>' : '';
-      return '<span class="flow-item"><span class="step"><span class="step-num" aria-hidden="true">' + (i + 1) + '</span>' + esc(s) + '</span>' + arrow + '</span>';
+      var arrow = i < stepList.length - 1 ? '<div class="varrow" aria-hidden="true">&#8595;</div>' : '';
+      return '<div class="vstep"><span class="step-num" aria-hidden="true">' + (i + 1) + '</span><span class="step-text">' + esc(s) + '</span></div>' + arrow;
     }).join('');
-    return '<article class="defcard" id="def-' + esc(d.id) + '">'
-      + '<div class="def-top"><div class="def-main">'
+    /* Adaptive fit: the longer the definition, Quick Notes or steps, the
+       smaller every font in the card (--fit), so the definition, the How It
+       Works board and both right-side squares always stay in one panel. */
+    var stepsLen = stepList.join("").length;
+    var fit = 1;
+    if ((d.hi || "").length > 225 || (d.sticky || "").length > 55 || (d.short || "").length > 75 || stepsLen > 140) fit = 0.85;
+    else if ((d.hi || "").length > 180 || (d.sticky || "").length > 45 || (d.short || "").length > 60 || stepsLen > 95) fit = 0.93;
+    var side = '';
+    if (d.sticky) side += '<div class="qn"><span class="qn-tape">QUICK NOTES</span><p class="qn-text">' + esc(d.sticky) + '</p></div>';
+    if (d.short) side += '<div class="inshort2"><span class="lab">IN SHORT</span><p>' + esc(d.short) + '</p></div>';
+    return '<article class="defcard" id="def-' + esc(d.id) + '" style="--fit:' + fit + '">'
       + '<div class="def-title-row"><svg class="ic" aria-hidden="true"><use href="#i-sprout"/></svg><h3>' + esc(d.t) + '</h3>'
       + '<span class="subj">' + esc(SUBJ_LABEL[d.s] || d.s) + '</span></div>'
       + '<div class="gold-rule"></div>'
       + '<p class="hi" lang="hi-Latn">' + esc(d.hi) + '</p>'
-      + (d.short ? '<div class="inshort"><span class="lab"><svg class="ic" aria-hidden="true"><use href="#i-sprout"/></svg>In Short:</span>' + esc(d.short) + '</div>' : '')
-      + '</div></div>'
-      + (steps ? '<div class="def-block"><h4><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg>How It Works?</h4><div class="flow">' + steps + '</div></div>' : '')
-      + (d.sticky ? '<div class="def-block"><svg class="sprig" aria-hidden="true"><use href="#i-sprout"/></svg><h4><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>Quick Notes</h4><div class="notes-row">'
-      + '<div class="sticky">' + esc(d.sticky) + '</div></div></div>' : '')
+      + '<div class="panel">'
+      + (steps ? '<div class="hiw"><h4><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg>How It Works?</h4><div class="vflow">' + steps + '</div></div>' : '')
+      + (side ? '<div class="side">' + side + '</div>' : '')
+      + '</div>'
       + '</article>';
   }
   function renderDefs(){
