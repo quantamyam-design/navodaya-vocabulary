@@ -223,9 +223,16 @@ html[data-theme="night"] .theme-toggle .ic-moon{display:none}
    steps, gold badges, down arrows, step text in Laila); RIGHT = Quick Notes
    square sticky note (label on the tape) with the In Short square below it.
    --fit is set per card in JS: longer content shrinks every font in the
-   card so definition + board + both squares stay inside one panel. */
-.panel{display:flex;gap:14px;align-items:flex-start;margin-top:16px}
-.hiw{flex:1 1 auto;min-width:0;background:var(--hiw-bg);color:var(--hiw-text);border-radius:14px;padding:14px 14px 16px;box-shadow:var(--shadow)}
+   card so definition + board + both squares stay inside one panel.
+   The stretch is ONE-WAY: the right column (Quick Notes + In Short)
+   flex-grows to fill the How It Works board's height on long cards
+   (content stays vertically centered), so no empty space is left under
+   In Short. The board itself keeps its natural height
+   (align-self:flex-start) and never stretches to the right column, so
+   on short cards everything looks exactly as before and the boxes keep
+   their natural square size. */
+.panel{display:flex;gap:14px;align-items:stretch;margin-top:16px}
+.hiw{flex:1 1 auto;align-self:flex-start;min-width:0;background:var(--hiw-bg);color:var(--hiw-text);border-radius:14px;padding:14px 14px 16px;box-shadow:var(--shadow)}
 .hiw h4{font-family:var(--sans);font-weight:800;font-size:17.5px;color:var(--hiw-text);margin:0 0 12px;display:flex;align-items:center;gap:8px}
 .hiw h4 .ic{color:var(--badge-bg);width:21px;height:21px;flex:0 0 auto}
 .vflow{display:flex;flex-direction:column}
@@ -234,10 +241,10 @@ html[data-theme="night"] .theme-toggle .ic-moon{display:none}
 .step-text{font-family:var(--laila);font-weight:600;font-size:calc(15.5px * var(--fit,1));line-height:1.32}
 .varrow{align-self:center;color:var(--badge-bg);font-size:15px;font-weight:800;line-height:1;padding:4px 0}
 .side{flex:0 0 204px;display:flex;flex-direction:column;gap:14px}
-.qn{position:relative;aspect-ratio:1/1;margin-top:9px;background:var(--cream-pill);color:#4A3319;border-radius:6px;box-shadow:0 10px 20px rgba(58,35,10,.30);transform:rotate(-2deg) translateY(-3px);display:flex;align-items:center;justify-content:center;padding:20px 14px 12px}
+.qn{position:relative;flex:1 1 auto;aspect-ratio:1/1;margin-top:9px;background:var(--cream-pill);color:#4A3319;border-radius:6px;box-shadow:0 10px 20px rgba(58,35,10,.30);transform:rotate(-2deg) translateY(-3px);display:flex;align-items:center;justify-content:center;padding:20px 14px 12px}
 .qn-tape{position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(1.5deg);background:rgba(232,163,61,.55);color:#5B3A08;font-size:8.5px;font-weight:800;letter-spacing:.13em;padding:4px 9px 3px;border-radius:2px;white-space:nowrap;box-shadow:0 1px 2px rgba(58,35,10,.15)}
 .qn-text{font-family:var(--hand);font-weight:700;font-size:calc(20px * var(--fit,1));line-height:1.22;text-align:center;margin:0}
-.inshort2{aspect-ratio:1/1;background:var(--inshort-bg);border:1px solid var(--line-strong);border-radius:12px;padding:12px 13px}
+.inshort2{flex:1 1 auto;aspect-ratio:1/1;background:var(--inshort-bg);border:1px solid var(--line-strong);border-radius:12px;padding:12px 13px;display:flex;flex-direction:column;justify-content:center}
 .inshort2 .lab{display:block;font-size:9.5px;font-weight:800;letter-spacing:.16em;color:var(--accent-deep);margin-bottom:5px}
 .inshort2 p{margin:0;font-size:calc(11.5px * var(--fit,1));line-height:1.5}
 @media (max-width:760px){
