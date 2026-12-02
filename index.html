@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<script>try{var _t=localStorage.getItem("nv-theme");if(_t==="night")document.documentElement.setAttribute("data-theme","night");}catch(e){}</script>
+<meta name="description" content="Navodaya Vocabulary — 6,733 English to Hindi words and 220 important definitions with diagrams for Class 6 Navodaya (JNVST) aspirants." />
+<link rel="icon" href="data:," />
+<title>Navodaya Vocabulary — English to Hindi Words &amp; Definitions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Atkinson+Hyperlegible:wght@400;700&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --sans:"Baloo 2","Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --hand:"Caveat","Patrick Hand",cursive;
+  --hand-hi:"Kalam","Patrick Hand",cursive;
+  --ground:#FDFBF6; --surface:#FFFFFF; --soft:#F7F1E1;
+  --ink:#2A1B0C; --muted:#7A5C33; --line:#E7D9BC; --line-strong:#CDB488;
+  --accent:#CE8A1D; --accent-hover:#B97A12; --accent-deep:#9C6206; --amber:#D97E06;
+  --green:#4E7A2E; --green-soft:#E4F0D2;
+  --navy:#2A1B0C; --navy-deep:#1D1207;
+  --orange:#D96C06; --orange-deep:#BC5A06; --peach:#FBE8D3; --peach-soft:#FBEEDC;
+  --nw-yellow:#F7E7B0; --nw-blue:#9C6206; --nw-blue-soft:#F7EBC8;
+  --board:#F5F1E8; --board-text:#2A1B0C;
+  --cream-pill:#F3E3BC; --pill-ink:#2A1B0C;
+  --shadow:0 1px 2px rgba(58,35,10,.08),0 10px 24px rgba(58,35,10,.10);
+  --inshort-bg:#FBF0D2;
+  --wotd-accent:#9C6206;
+  --board-border:rgba(42,27,12,.4); --board-fill:rgba(42,27,12,.05); --board-fill-hover:rgba(42,27,12,.12);
+  --board-chip-bg:rgba(42,27,12,.06); --board-chip-border:rgba(42,27,12,.3); --board-today-border:rgba(42,27,12,.4);
+  --header-bg:#F5F1E8; --header-line:#E0D2B4; --header-ink:#2A1B0C; --header-shadow:0 2px 10px rgba(58,35,10,.10);
+  --footer-bg:#F5F1E8; --footer-line:transparent; --footer-mark:rgba(58,35,10,.13); --footer-ink:#2A1B0C; --footer-shadow:0 1px 0 rgba(255,255,255,.65);
+  --toggle-bg:#FFFFFF; --toggle-ink:#B97A12;
+  --step-shadow:0 1px 2px rgba(58,35,10,.10),0 4px 10px rgba(58,35,10,.08);
+  --flow-inset:inset 0 1px 0 rgba(255,255,255,.6);
+  color-scheme:light;
+}
+html[data-theme="night"]{
+  --ground:#16100A; --surface:#271A0E; --soft:#33220F;
+  --ink:#F7EDD8; --muted:#C9AE85; --line:#473218; --line-strong:#6B4C26;
+  --accent:#E8A33D; --accent-hover:#F0B45A; --accent-deep:#F2C063; --amber:#E8930C;
+  --green:#9BD174; --green-soft:#2C3F1E;
+  --navy:#F7EDD8; --navy-deep:#FFFFFF;
+  --orange:#F58220; --orange-deep:#F5A54D; --peach:#4A3319; --peach-soft:#3A2812;
+  --nw-yellow:#4A3A14; --nw-blue:#F2C063; --nw-blue-soft:#3A2C12;
+  --board:#1D1207; --board-text:#FFF7E0;
+  --cream-pill:#F3E3BC; --pill-ink:#2A1B0C;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 24px rgba(0,0,0,.35);
+  --inshort-bg:#40300F;
+  --wotd-accent:#FFE9A8;
+  --board-border:rgba(255,247,224,.55); --board-fill:rgba(255,247,224,.12); --board-fill-hover:rgba(255,247,224,.24);
+  --board-chip-bg:rgba(255,247,224,.14); --board-chip-border:rgba(255,247,224,.35); --board-today-border:rgba(255,247,224,.45);
+  --header-bg:#120D08; --header-line:#3A2A16; --header-ink:#F7EDD8; --header-shadow:0 2px 10px rgba(0,0,0,.5);
+  --footer-bg:#120D08; --footer-line:#3A2A16; --footer-mark:rgba(247,237,216,.10); --footer-ink:#F7EDD8; --footer-shadow:0 1px 0 rgba(0,0,0,.5);
+  --toggle-bg:#271A0E; --toggle-ink:#F2C063;
+  --step-shadow:0 1px 2px rgba(0,0,0,.35),0 4px 10px rgba(0,0,0,.22);
+  --flow-inset:inset 0 1px 0 rgba(247,237,216,.06);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
+:focus-visible{outline:2px solid var(--accent-deep);outline-offset:2px;border-radius:6px}
+button,input{font-family:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{overflow-wrap:break-word}
+p,span,div{overflow-wrap:break-word}
+
+/* ---------- header ---------- */
+header.site{padding:18px 0 2px}
+.eyebrow{font-family:var(--hand);font-size:21px;color:var(--orange-deep);margin:0;line-height:1.1}
+h1.title{font-family:var(--serif);font-weight:700;font-size:clamp(27px,7.2vw,42px);line-height:1.1;margin:0 0 4px;color:var(--navy-deep);letter-spacing:-.01em;white-space:nowrap}
+.subtitle{font-size:15.5px;color:var(--muted);margin:0 0 8px;max-width:640px}
+.stats{display:flex;flex-wrap:wrap;gap:2px 16px;margin:0}
+.stat{white-space:nowrap}
+.stat b{font-family:var(--serif);font-size:16.5px;color:var(--navy)}
+.stat span{color:var(--muted);font-size:13.5px;margin-left:3px}
+nav.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px;position:sticky;top:0;background:var(--ground);padding:8px 0;z-index:20}
+nav.tabs a{display:inline-flex;align-items:center;min-height:40px;padding:5px 14px;border-radius:999px;border:1.5px solid var(--line-strong);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav.tabs a:hover{border-color:var(--accent);color:var(--accent-deep)}
+
+/* ---------- word of the day ---------- */
+.wotd{margin:22px 0 8px;background:var(--board);color:var(--board-text);border-radius:18px;padding:22px 22px 18px;position:relative;overflow:hidden}
+.wotd::after{content:"";position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:rgba(245,130,32,.16);pointer-events:none}
+.wotd .label{font-family:var(--hand);font-size:24px;color:var(--orange);margin:0}
+.wotd-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;position:relative;z-index:2}
+.wotd-refresh{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--board-border);background:var(--board-fill);color:var(--wotd-accent);font-size:26px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;position:relative;z-index:2;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.wotd-refresh:hover{background:var(--board-fill-hover)}
+.wotd-refresh:active{transform:scale(.94)}
+.wotd-today{margin-top:12px;background:transparent;border:1px solid var(--board-today-border);color:var(--wotd-accent);border-radius:999px;padding:7px 16px;font-size:14.5px;font-weight:600;cursor:pointer;position:relative;z-index:2;touch-action:manipulation}
+#wotd-body{position:relative;z-index:1}
+.wotd-today:hover{background:var(--board-chip-bg)}
+.wotd .w{font-family:var(--serif);font-size:clamp(28px,5vw,38px);font-weight:700;margin:2px 0 0}
+.wotd .pos{opacity:.75;font-size:14px;font-style:italic}
+.wotd .headrow{display:flex;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;margin-top:2px}
+.wotd .headrow .w{flex:1 1 auto;min-width:0}
+.wotd .headrow .hi{flex:0 1 auto}
+.wotd .hi{font-family:var(--hand-hi);font-size:clamp(24px,4.5vw,32px);font-weight:700;line-height:1.4;margin:0;color:var(--wotd-accent);text-align:right}
+.wotd .en{opacity:.92;margin:0 0 6px}
+.wotd .ex{opacity:.8;font-style:italic;margin:0}
+.wotd .syn{display:inline-block;margin-top:10px;background:var(--board-chip-bg);border:1px solid var(--board-chip-border);border-radius:999px;padding:3px 12px;font-size:14px}
+
+/* ---------- sections ---------- */
+section{padding:26px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-head h2{font-family:var(--serif);font-size:clamp(26px,4.5vw,34px);margin:0;color:var(--navy-deep)}
+.sec-head .count{color:var(--muted);font-size:15px}
+.sec-note{color:var(--muted);margin:0 0 14px;max-width:680px}
+
+/* ---------- search ---------- */
+.searchbox{display:flex;gap:8px;flex-wrap:wrap}
+.searchbox input{flex:1 1 240px;min-height:52px;font-size:18px;padding:10px 16px;border:1.5px solid var(--line-strong);border-radius:14px;background:var(--surface);color:var(--ink)}
+.searchbox input::placeholder{color:var(--muted)}
+.searchbox button{min-height:52px;padding:10px 22px;border:0;border-radius:14px;background:var(--accent);color:#FFFDF5;font-size:17px;font-weight:700;cursor:pointer}
+.searchbox button:hover{background:var(--accent-hover)}
+.result-meta{color:var(--muted);margin:12px 0 4px;min-height:24px}
+.empty{display:none;background:var(--soft);border:1px dashed var(--line-strong);border-radius:14px;padding:18px;text-align:center;color:var(--muted)}
+.empty b{color:var(--ink)}
+
+/* ---------- word cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card .headrow{display:flex;align-items:baseline;justify-content:space-between;gap:4px 14px;flex-wrap:wrap}
+.card .headrow .word{flex:1 1 auto;min-width:0}
+.card .headrow .hi{flex:0 1 auto}
+.card .word{font-family:var(--serif);font-size:25px;font-weight:700;color:var(--navy);margin:0;line-height:1.2}
+.card .pos{color:var(--muted);font-size:13.5px;font-style:italic;margin:1px 0 8px}
+.card .hi{font-family:var(--hand-hi);font-size:24px;font-weight:700;line-height:1.4;margin:0;text-align:right}
+.card .en{color:var(--ink);margin:0 0 8px;font-size:16px}
+.card .ex{color:var(--muted);font-style:italic;font-size:15.5px;margin:0 0 4px}
+.card .exh{color:var(--muted);font-size:15.5px;margin:0 0 10px}
+.card .syn{margin-top:auto;align-self:flex-start;background:var(--green-soft);color:var(--green);border-radius:999px;padding:3px 12px;font-size:13.5px;font-weight:600}
+.card .lvl{align-self:flex-start;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:2px 9px;margin:0 0 8px}
+.card .lv1{background:var(--green-soft);color:var(--green)}
+.card .lv2{background:var(--nw-blue-soft);color:var(--nw-blue)}
+.card .lv3{background:var(--peach-soft);color:var(--orange-deep)}
+.card .lv4{background:var(--nw-yellow);color:var(--accent-deep)}
+.past-label{font-family:var(--hand);font-size:21px;color:var(--orange-deep);margin:0 0 6px}
+.daynav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:2px 0 4px}
+.daynav button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line-strong);background:var(--surface);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
+.daynav button:hover:not(:disabled){border-color:var(--accent);color:var(--accent-deep)}
+.daynav button:disabled{opacity:.45;cursor:default}
+.daynav .today-btn{background:var(--orange);border-color:var(--orange);color:#fff}
+.daynav .today-btn:hover{background:var(--orange-deep);color:#fff}
+
+/* ---------- definitions ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.filters button{min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--line-strong);background:var(--surface);color:var(--ink);font-weight:600;font-size:15.5px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#fff}
+.defgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin-top:14px}
+.defcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.defcard h3{font-family:var(--hand);font-size:30px;font-weight:700;color:var(--navy);margin:0 0 2px;line-height:1.15}
+.defcard .subj{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--orange-deep);background:var(--peach-soft);border-radius:6px;padding:2px 8px;margin-bottom:10px}
+.defcard .en{margin:0 0 6px}
+.defcard .hi{margin:0 0 12px;font-weight:600}
+.defcard .diagram{max-width:480px;margin:0 auto;width:100%;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px}
+.defcard .diagram svg{max-width:100%;height:auto;display:block}
+.defcard .diagram-img{max-width:480px;margin:0 auto 10px;width:100%;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px}
+.defcard .diagram-img img{width:100%;height:auto;display:block;border-radius:6px}
+.defcard .diagram-img figcaption{font-family:var(--hand);font-size:19px;color:var(--muted);text-align:center;margin-top:6px}
+.defcard .svg-cap{font-family:var(--hand);font-size:19px;color:var(--muted);text-align:center;margin-top:6px}
+.more-row{text-align:center;margin:20px 0 4px}
+.more-row button{min-height:48px;padding:10px 30px;border-radius:14px;border:0;background:var(--navy);color:#FFFDF5;font-weight:700;font-size:16.5px;cursor:pointer}
+.more-row button:hover{background:var(--navy-deep)}
+
+footer.site{margin-top:44px;position:relative;overflow:hidden;border-radius:18px;background:var(--footer-bg);border:1px solid var(--footer-line);min-height:clamp(160px,24vw,220px);display:flex;align-items:center;justify-content:center;text-align:center}
+footer.site .footer-mark{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-weight:800;font-size:clamp(96px,19vw,210px);line-height:1;letter-spacing:.01em;color:var(--footer-mark);white-space:nowrap;pointer-events:none;user-select:none}
+footer.site .footer-for{position:relative;z-index:1;margin:0;font-family:var(--hand-hi);font-weight:700;font-size:clamp(28px,5.4vw,40px);line-height:1.3;color:var(--footer-ink);text-shadow:var(--footer-shadow)}
+.loading{text-align:center;color:var(--muted);padding:28px 0}
+
+@media (max-width:760px){
+  .grid,.defgrid{grid-template-columns:1fr}
+  header.site{padding-top:14px}
+  .wotd{padding:18px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+}
+
+/* ===== Warm dark theme (reference image) ===== */
+h1.title,.sec-head h2,.card .word,.wotd .w{font-family:var(--sans);font-weight:800;color:var(--navy-deep)}
+header.site{position:sticky;top:0;z-index:30;background:transparent;padding:10px 0;text-align:center}
+header.site::before{content:"";position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);width:100vw;background:var(--header-bg);border-bottom:1px solid var(--header-line);box-shadow:var(--header-shadow);z-index:-1}
+.headline{font-family:var(--sans);font-weight:700;font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--header-ink);margin:0;flex:1 1 auto;white-space:nowrap}
+.brand-circles{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:560px;margin:0 auto}
+.mascot{width:46px;height:46px;flex:0 0 auto;object-fit:cover;border-radius:50%;border:2px solid #C89B4E;background:#FBF7EE;box-shadow:0 1px 4px rgba(58,35,10,.25)}
+.nv-circle{width:46px;height:46px;flex:0 0 auto;border-radius:50%;border:2px solid var(--accent);background:#F3E3BC;color:#2A1B0C;display:inline-flex;align-items:center;justify-content:center;font-family:var(--sans);font-weight:800;font-size:16px;letter-spacing:.06em;box-shadow:0 1px 4px rgba(58,35,10,.25)}
+.theme-toggle{width:38px;height:38px;flex:0 0 auto;border-radius:50%;border:2px solid var(--line-strong);background:var(--toggle-bg);color:var(--toggle-ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;box-shadow:0 1px 4px rgba(58,35,10,.18);touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.theme-toggle .ic{width:19px;height:19px}
+.theme-toggle .ic-sun{display:none}
+html[data-theme="night"] .theme-toggle .ic-sun{display:block}
+html[data-theme="night"] .theme-toggle .ic-moon{display:none}
+.theme-toggle:active{transform:scale(.94)}
+.ic{width:22px;height:22px;display:inline-block;vertical-align:middle}
+.wotd{border:1px solid var(--line)}
+.card .word{font-size:24px}
+.filters button[aria-pressed="true"]{background:var(--cream-pill);border-color:var(--cream-pill);color:var(--pill-ink)}
+.daynav .today-btn{background:var(--cream-pill);border-color:var(--cream-pill);color:var(--pill-ink)}
+.daynav .today-btn:hover{background:#EAD49E;color:var(--pill-ink)}
+.searchbox button{background:var(--accent);color:var(--pill-ink)}
+.searchbox button:hover{background:var(--accent-hover)}
+.more-row button{background:var(--cream-pill);color:var(--pill-ink)}
+.more-row button:hover{background:#EAD49E}
+
+/* definition cards — reference layout */
+.defgrid{grid-template-columns:1fr;max-width:920px;margin-left:auto;margin-right:auto}
+.defcard{border-radius:20px;padding:22px;position:relative}
+.def-top{display:flex;gap:20px;align-items:flex-start}
+.def-main{flex:1 1 54%;min-width:0}
+.def-media{flex:1 1 46%;min-width:0;max-width:440px;width:100%}
+.def-media .diagram-img{max-width:none;margin:0 0 10px}
+.def-media .diagram{max-width:none;margin:0}
+.def-title-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.def-title-row .ic{width:27px;height:27px;color:var(--green);flex:0 0 auto}
+.defcard h3{font-family:var(--sans);font-weight:800;font-size:29px;color:var(--navy-deep);margin:0}
+.def-title-row .subj{margin:0 0 0 auto}
+.gold-rule{width:64px;height:3px;border-radius:2px;background:var(--accent);margin:10px 0 12px}
+.defcard .hi{color:var(--muted)}
+.inshort{background:var(--inshort-bg);border:1px solid var(--line-strong);border-radius:12px;padding:12px 14px;margin-top:12px}
+.inshort .lab{color:var(--accent);font-weight:800;display:inline-flex;align-items:center;gap:6px;margin-right:6px}
+.inshort .lab .ic{width:18px;height:18px;color:var(--green)}
+.def-block{margin-top:18px;border-top:1px solid var(--line);padding-top:14px;position:relative}
+.def-block h4{font-family:var(--sans);font-weight:800;font-size:20px;color:var(--navy-deep);margin:0 0 12px;display:flex;align-items:center;gap:9px}
+.def-block h4 .ic{color:var(--accent);width:23px;height:23px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--board);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--flow-inset)}
+.flow-item{display:inline-flex;align-items:center;gap:8px;max-width:100%}
+.step{display:inline-flex;align-items:center;gap:8px;max-width:100%;background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;padding:4px 14px 4px 4px;font-weight:600;font-size:clamp(13.5px,3.6vw,15.5px);line-height:1.35;box-shadow:var(--step-shadow)}
+.step-num{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--pill-ink);font-size:13px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;line-height:1}
+.flow .arrow{color:var(--accent-deep);font-size:17px;font-weight:800;flex:0 0 auto;line-height:1}
+.notes-row{display:flex;gap:18px;align-items:flex-start;justify-content:flex-end}
+.notes{list-style:none;margin:0;padding:0;display:grid;gap:9px;flex:1 1 auto}
+.notes li{display:flex;gap:10px;align-items:flex-start}
+.tick{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#7FB069;display:inline-flex;align-items:center;justify-content:center;margin-top:2px}
+.tick svg{width:12px;height:12px;color:#1D1207}
+.sticky{flex:0 0 auto;background:var(--cream-pill);color:#4A3319;font-family:var(--hand);font-weight:700;font-size:23px;line-height:1.25;padding:16px 16px 14px;border-radius:6px;transform:rotate(2deg);box-shadow:0 8px 18px rgba(0,0,0,.4);max-width:225px;position:relative;margin-top:10px}
+.sticky::before{content:"";position:absolute;top:-9px;left:50%;transform:translateX(-50%) rotate(-2deg);width:64px;height:18px;background:rgba(232,163,61,.5);border-radius:2px}
+.sprig{position:absolute;right:6px;top:8px;width:34px;height:34px;color:#5F7D3A;opacity:.55;pointer-events:none}
+@media (max-width:760px){
+  .def-top{flex-direction:column}
+  .def-media{max-width:none}
+  .notes-row{flex-direction:column}
+  .sticky{max-width:250px;align-self:flex-end}
+  .mascot{width:40px;height:40px}
+  .nv-circle{width:40px;height:40px;font-size:14px}
+  .theme-toggle{width:34px;height:34px}
+  .theme-toggle .ic{width:17px;height:17px}
+  .headline{font-size:10.5px;letter-spacing:.07em}
+  .brand-circles{gap:8px}
+  /* How It Works: vertical stack on phone — full-width steps, centered down-arrow between them */
+  .flow{flex-direction:column;flex-wrap:nowrap;align-items:stretch;padding:14px}
+  .flow-item{flex-direction:column;align-items:stretch;gap:6px}
+  .flow-item .step{width:100%;border-radius:14px;padding:7px 12px 7px 6px}
+  .flow-item .arrow{align-self:center;transform:rotate(90deg);font-size:18px}
+}
+@media (max-width:380px){
+  .mascot{width:36px;height:36px}
+  .nv-circle{width:36px;height:36px;font-size:13px}
+  .theme-toggle{width:32px;height:32px}
+  .headline{font-size:10px;letter-spacing:.05em}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-sprout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M12 13c0-3.8 2.8-5.8 7-5.8 0 3.8-2.8 5.8-7 5.8z"/><path d="M12 10.5C12 7.2 9.7 5.4 6 5.4c0 3.3 2.3 5.1 6 5.1z"/></g></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.7 7.7 0 0 0-1.7-1L14.8 3h-4l-.5 2.6a7.7 7.7 0 0 0-1.7 1l-2.4-1-2 3.4L6.2 11a7.6 7.6 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.7 7.7 0 0 0 1.7 1l.5 2.6h4l.5-2.6a7.7 7.7 0 0 0 1.7-1l2.4 1 2-3.4L19.4 13zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></symbol>
+<symbol id="i-pencil" viewBox="0 0 24 24"><path fill="currentColor" d="M3 17.2V21h3.8L17.9 9.9l-3.8-3.8L3 17.2zM20.7 7.1a1 1 0 0 0 0-1.4l-2.4-2.4a1 1 0 0 0-1.4 0l-1.8 1.8 3.8 3.8 1.8-1.8z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.8l5 5L19.5 6.5"/></g></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7.5 4.5 4 4.5v13c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2v-13c-3.5 0-6 .5-8 2z"/><path d="M12 6.5v13"/></g></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/><path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"/></g></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M20.6 14.1A8.9 8.9 0 0 1 9.9 3.4a.7.7 0 0 0-.9-.9 10.5 10.5 0 1 0 12.5 12.5.7.7 0 0 0-.9-.9z"/></symbol>
+</defs></svg>
+<div class="wrap">
+
+  <header class="site">
+    <div class="brand-circles">
+      <img class="mascot" src="assets/mascot.webp" alt="Navodaya Vocabulary ka mascot — graduation cap pehne chhota robot, kitaab padhta hua" width="46" height="46" />
+      <h1 class="headline">Learn · Understand · Grow</h1>
+      <span class="nv-circle" role="img" aria-label="Navodaya Vocabulary">NV</span>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Night mode karo" aria-pressed="false" title="Day / Night">
+        <svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="wotd" id="wotd" aria-live="polite">
+    <div class="wotd-top">
+      <p class="label">Aaj ka shabd · Word of the Day</p>
+      <button type="button" class="wotd-refresh" id="wotd-refresh" aria-label="Koi aur random word dikhao" title="Naya word">&#8635;</button>
+    </div>
+    <div id="wotd-body">
+      <p class="loading" style="color:inherit;opacity:.7">Loading…</p>
+    </div>
+    <button type="button" class="wotd-today" id="wotd-today" hidden>&#8592; Aaj ka shabd wapas</button>
+  </div>
+
+  <main>
+    <section id="daily20" aria-labelledby="daily-h">
+      <p class="eyebrow" style="margin-bottom:2px">Aaj ke words</p>
+      <div class="sec-head">
+        <h2 id="daily-h">Today's 20 Words</h2>
+      </div>
+      <p class="past-label" id="daily-past" hidden></p>
+      <div class="daynav">
+        <button type="button" id="daily-prev">&#8249; Pichhla din</button>
+        <button type="button" id="daily-next">Agla din &#8250;</button>
+        <button type="button" id="daily-today" class="today-btn" hidden>Aaj ke words</button>
+      </div>
+      <div class="grid" id="daily-grid"></div>
+    </section>
+
+    <section id="daily-defs" aria-labelledby="daily-defs-h">
+      <div class="sec-head">
+        <h2 id="daily-defs-h">Aaj ki 3 Definitions</h2>
+      </div>
+      <p class="past-label" id="def-past" hidden></p>
+      <p class="sec-note">Roz sirf 3 definitions — pehle basic topics, phir dheere-dheere hard wale. Kal wali definitions dobara dekhni ya sunani ho, to Pichhla din dabao.</p>
+      <div class="daynav">
+        <button type="button" id="def-prev">&#8249; Pichhla din</button>
+        <button type="button" id="def-next">Agla din &#8250;</button>
+        <button type="button" id="def-today" class="today-btn" hidden>Aaj ki definitions</button>
+      </div>
+      <div class="defgrid" id="daily-def-grid"></div>
+    </section>
+
+    <section id="words" aria-labelledby="words-h">
+      <div class="sec-head">
+        <h2 id="words-h">Words</h2>
+        <span class="count">6,733 words · search se milenge</span>
+      </div>
+      <p class="sec-note">Yahaan roz sirf <b>aaj ke 20 words</b> hi dikhte hain — upar wale section mein. Baaki saare <b>6,733 words</b> website mein hi hain; koi bhi word chahiye to neeche search karo. English ya Hindi — dono mein search chalega: jaise <b>water</b> likho, ya <b>पानी</b> likho, word mil jayega. Bina search kiye lambi list nahi dikhti — roz ke 20, bas utna hi.</p>
+
+      <form class="searchbox" id="search-form" role="search">
+        <input type="search" id="q" placeholder="Search — water, पानी, photosynthesis…" aria-label="Search words in English or Hindi" autocomplete="off" />
+        <button type="submit">Search</button>
+      </form>
+      <p class="result-meta" id="result-meta" aria-live="polite"></p>
+      <div class="empty" id="empty-box">
+        <p style="margin:0"><b>No word found.</b><br />Is spelling se koi word nahi mila. Dusri spelling try karo, ya upar aaj ke 20 words dekho.</p>
+      </div>
+
+      <div class="grid" id="word-grid"></div>
+    </section>
+
+    <section id="definitions" aria-labelledby="defs-h">
+      <div class="sec-head">
+        <h2 id="defs-h">Important Definitions</h2>
+        <span class="count">220 topics · har ek ke saath diagram</span>
+      </div>
+      <p class="sec-note">Science, Maths, English aur Social Science ke sabse important topics — chhoti si definition English mein, Hindi matlab ke saath, aur samajhne ke liye saaf diagram.</p>
+      <div class="filters" id="def-filters" role="group" aria-label="Filter definitions by subject">
+        <button type="button" data-subj="all" aria-pressed="true">All · 220</button>
+        <button type="button" data-subj="science" aria-pressed="false">Science · 70</button>
+        <button type="button" data-subj="maths" aria-pressed="false">Maths · 50</button>
+        <button type="button" data-subj="english" aria-pressed="false">English · 40</button>
+        <button type="button" data-subj="social" aria-pressed="false">Social Science · 60</button>
+      </div>
+      <div class="defgrid" id="def-grid"></div>
+      <div class="more-row" id="def-more-row" hidden>
+        <button type="button" id="def-more">Aur definitions dikhao</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <span class="footer-mark" aria-hidden="true">Hritik</span>
+    <p class="footer-for">Built for Darshani</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var WORDS = [], DEFS = [], LEVEL_LIST = [];
+  var DEF_PAGE = 12;
+  var state = { mode: "idle", query: "", results: [], defSubj: "all", defShown: DEF_PAGE };
+  var SUBJ_LABEL = { science: "Science", maths: "Maths", english: "English", social: "Social Science" };
+  var LEVEL_NAMES = ["", "Basic", "Elementary", "Intermediate", "Advanced"];
+
+  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+
+  /* ---------- Day / Night theme (choice saved per device) ----------
+     Default = Day (white). The head script already applied a saved
+     "night" choice before first paint; this just wires the toggle. */
+  var themeBtn = document.getElementById("theme-toggle");
+  function syncThemeBtn(){
+    var night = document.documentElement.getAttribute("data-theme") === "night";
+    themeBtn.setAttribute("aria-pressed", night ? "true" : "false");
+    themeBtn.setAttribute("aria-label", night ? "Day mode karo" : "Night mode karo");
+  }
+  themeBtn.addEventListener("click", function(){
+    var night = document.documentElement.getAttribute("data-theme") === "night";
+    if (night) document.documentElement.removeAttribute("data-theme");
+    else document.documentElement.setAttribute("data-theme", "night");
+    try { localStorage.setItem("nv-theme", night ? "day" : "night"); } catch (e) {}
+    syncThemeBtn();
+  });
+  syncThemeBtn();
+
+  function wordCard(w){
+    return '<article class="card">'
+      + '<div class="headrow"><h3 class="word">' + esc(w[0]) + '</h3>'
+      + '<p class="hi" lang="hi">' + esc(w[5]) + '</p></div>'
+      + '<p class="pos">' + esc(w[1]) + '</p>'
+      + '<p class="en">' + esc(w[2]) + '</p>'
+      + '<p class="ex">&ldquo;' + esc(w[3]) + '&rdquo;</p>'
+      + '<p class="exh" lang="hi">' + esc(w[6]) + '</p>'
+      + (w[4] ? '<span class="syn">Synonym: ' + esc(w[4]) + '</span>' : '')
+      + '</article>';
+  }
+
+  /* ---------- Word of the Day ---------- */
+  var wotdCurrent = -1;
+  function dailyWotdIndex(){
+    var now = new Date();
+    var start = new Date(now.getFullYear(), 0, 0);
+    var dayOfYear = Math.floor((now - start) / 86400000);
+    return dayOfYear % WORDS.length;
+  }
+  function wotdBodyHTML(w){
+    return '<div class="headrow"><p class="w">' + esc(w[0]) + ' <span class="pos">' + esc(w[1]) + '</span></p>'
+      + '<p class="hi" lang="hi">' + esc(w[5]) + '</p></div>'
+      + '<p class="en">' + esc(w[2]) + '</p>'
+      + '<p class="ex">&ldquo;' + esc(w[3]) + '&rdquo; · <span lang="hi">' + esc(w[6]) + '</span></p>'
+      + (w[4] ? '<span class="syn">Synonym: ' + esc(w[4]) + '</span>' : '');
+  }
+  function renderWotd(){
+    var i = dailyWotdIndex();
+    wotdCurrent = i;
+    document.getElementById("wotd-body").innerHTML = wotdBodyHTML(WORDS[i]);
+    document.getElementById("wotd-today").hidden = true;
+  }
+  function refreshWotd(){
+    if (!WORDS.length) return;
+    var i;
+    do { i = Math.floor(Math.random() * WORDS.length); } while (WORDS.length > 1 && i === wotdCurrent);
+    wotdCurrent = i;
+    document.getElementById("wotd-body").innerHTML = wotdBodyHTML(WORDS[i]);
+    document.getElementById("wotd-today").hidden = false;
+  }
+  /* Delegated clicks: survive any re-render of the card body, and fire even
+     if the buttons were in the DOM before the data finished loading. */
+  document.addEventListener("click", function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest("#wotd-refresh")) refreshWotd();
+    else if (t.closest("#wotd-today")) renderWotd();
+  });
+
+  /* ---------- Search ---------- */
+  function scoreWord(w, q, ql){
+    var word = w[0].toLowerCase();
+    if (word === ql) return 100;
+    if (w[5] === q) return 95;
+    if (word.indexOf(ql) === 0) return 80;
+    if (w[5].indexOf(q) !== -1 || w[6].indexOf(q) !== -1) return 70;
+    if (word.indexOf(ql) !== -1) return 60;
+    if (w[4] && w[4].toLowerCase().indexOf(ql) !== -1) return 45;
+    if (w[2].toLowerCase().indexOf(ql) !== -1) return 30;
+    if (w[3].toLowerCase().indexOf(ql) !== -1) return 15;
+    return 0;
+  }
+  function runSearch(q){
+    q = q.trim();
+    state.query = q;
+    if (!q){ state.mode = "idle"; state.results = []; renderWords(); return; }
+    var ql = q.toLowerCase(), scored = [];
+    for (var i = 0; i < WORDS.length; i++){
+      var s = scoreWord(WORDS[i], q, ql);
+      if (s > 0) scored.push([s, i, WORDS[i]]);
+    }
+    scored.sort(function(a,b){ return b[0]-a[0] || a[1]-b[1]; });
+    state.mode = "search";
+    state.results = scored.slice(0, 100).map(function(x){ return x[2]; });
+    renderWords();
+  }
+
+  /* ---------- Render search results (search-only: no default list) ---------- */
+  function renderWords(){
+    var grid = document.getElementById("word-grid");
+    var meta = document.getElementById("result-meta");
+    var empty = document.getElementById("empty-box");
+    empty.style.display = "none";
+
+    if (state.mode !== "search"){
+      grid.innerHTML = "";
+      meta.textContent = "";
+      return;
+    }
+    var total = state.results.length;
+    if (total === 0){
+      grid.innerHTML = "";
+      meta.textContent = "";
+      empty.style.display = "block";
+      return;
+    }
+    grid.innerHTML = state.results.map(wordCard).join("");
+    meta.textContent = "\u201C" + state.query + "\u201D ke liye " + total + (total === 100 ? "+ " : " ") + "results";
+  }
+
+  var debounce;
+  document.getElementById("q").addEventListener("input", function(e){
+    clearTimeout(debounce);
+    var v = e.target.value;
+    debounce = setTimeout(function(){ runSearch(v); }, 220);
+  });
+  document.getElementById("search-form").addEventListener("submit", function(e){
+    e.preventDefault();
+    runSearch(document.getElementById("q").value);
+  });
+
+  /* ---------- Definitions ---------- */
+  /* Diagram images (phone + desktop variants in assets/diagrams/) and the
+     SVG sketch data stay in the data/files but are NO LONGER rendered —
+     definition cards show text + the How It Works flow only. */
+  var IMG_DEFS = {
+    "photosynthesis": 1, "food-chain": 1, "water-cycle": 1, "evaporation": 1,
+    "condensation": 1, "precipitation": 1, "plant-parts": 1, "flower-parts": 1,
+    "human-digestive-system": 1, "human-respiratory-system": 1, "human-circulatory-system": 1, "human-skeletal-system": 1,
+    "cell": 1, "atom": 1, "molecule": 1, "force": 1,
+    "friction": 1, "gravity": 1, "magnet": 1, "electric-circuit": 1,
+    "light": 1, "reflection": 1, "sound": 1, "heat": 1,
+    "states-of-matter": 1, "melting": 1, "freezing": 1, "boiling": 1,
+    "habitat": 1, "adaptation": 1, "ecosystem": 1, "producers": 1,
+    "consumers": 1, "decomposers": 1, "herbivore": 1, "carnivore": 1,
+    "omnivore": 1, "seed-germination": 1, "pollination": 1, "soil": 1,
+    "rocks": 1, "weather": 1, "seasons": 1, "day-and-night": 1,
+    "solar-system": 1, "planets": 1, "air": 1, "oxygen": 1,
+    "carbon-dioxide": 1, "water": 1, "energy": 1, "motion": 1,
+    "simple-machines": 1, "metals": 1, "mixture": 1, "solution": 1,
+    "filtration": 1, "electric-bulb": 1, "conductor": 1, "insulator": 1,
+    "shadow": 1, "solar-eclipse": 1, "lunar-eclipse": 1, "food-groups": 1,
+    "nutrients": 1, "balanced-diet": 1, "germs": 1, "sun": 1,
+    "moon": 1, "living-things": 1, "place-value": 1, "fractions": 1,
+    "decimals": 1, "percentage": 1, "ratio": 1, "proportion": 1,
+    "average": 1, "perimeter": 1, "area": 1, "volume": 1,
+    "acute-angle": 1, "right-angle": 1, "obtuse-angle": 1, "straight-angle": 1,
+    "triangle": 1, "quadrilateral": 1, "circle": 1, "radius": 1,
+    "diameter": 1, "circumference": 1, "symmetry": 1, "factors": 1,
+    "multiples": 1, "hcf": 1, "lcm": 1, "prime-numbers": 1,
+    "composite-numbers": 1, "integers": 1, "bodmas": 1, "profit": 1,
+    "loss": 1, "simple-interest": 1, "speed": 1, "distance": 1,
+    "time": 1, "measurement-of-length": 1, "measurement-of-mass": 1, "measurement-of-capacity": 1,
+    "clock": 1, "calendar": 1, "bar-graph": 1, "pictograph": 1,
+    "odd-numbers": 1, "even-numbers": 1, "roman-numerals": 1, "rounding": 1,
+    "square-numbers": 1, "patterns": 1, "multiplication": 1, "division": 1,
+    "noun": 1, "pronoun": 1, "verb": 1, "adjective": 1,
+    "adverb": 1, "preposition": 1, "conjunction": 1, "interjection": 1,
+    "article": 1, "present-tense": 1, "past-tense": 1, "future-tense": 1,
+    "subject": 1, "predicate": 1, "sentence": 1, "phrase": 1,
+    "clause": 1, "active-voice": 1, "passive-voice": 1, "direct-speech": 1,
+    "indirect-speech": 1, "synonyms": 1, "antonyms": 1, "homophones": 1,
+    "prefix": 1, "suffix": 1, "idiom": 1, "proverb": 1,
+    "punctuation": 1, "paragraph": 1, "letter": 1, "essay": 1,
+    "story": 1, "poem": 1, "simile": 1, "metaphor": 1,
+    "singular": 1, "plural": 1, "comparative-degree": 1, "superlative-degree": 1,
+    "continents": 1, "oceans": 1, "map": 1, "globe": 1,
+    "latitude": 1, "longitude": 1, "equator": 1, "climate": 1,
+    "monsoon": 1, "mountains": 1, "plains": 1, "plateau": 1,
+    "desert": 1, "river": 1, "forest": 1, "agriculture": 1,
+    "kharif-crops": 1, "rabi-crops": 1, "seasons-in-india": 1, "national-symbols-of-india": 1,
+    "constitution-of-india": 1, "democracy": 1, "government": 1, "panchayat": 1,
+    "municipality": 1, "fundamental-rights": 1, "fundamental-duties": 1, "festivals-of-india": 1,
+    "transport": 1, "communication": 1, "money": 1, "bank": 1,
+    "market": 1, "trade": 1, "occupation": 1, "community": 1,
+    "family": 1, "school": 1, "hospital": 1, "post-office": 1,
+    "police": 1, "court": 1, "freedom-struggle-of-india": 1, "natural-resources": 1,
+    "conservation": 1, "pollution": 1, "environment": 1, "population": 1,
+    "history": 1, "geography": 1, "civics": 1, "village": 1,
+    "city": 1, "state": 1, "country": 1, "capital": 1,
+    "national-flag": 1, "national-anthem": 1, "election": 1, "neighbourhood": 1
+  };
+  function defCard(d){
+    var stepList = d.steps || [];
+    var steps = stepList.map(function(s, i){
+      var arrow = i < stepList.length - 1 ? '<span class="arrow" aria-hidden="true">&#8594;</span>' : '';
+      return '<span class="flow-item"><span class="step"><span class="step-num" aria-hidden="true">' + (i + 1) + '</span>' + esc(s) + '</span>' + arrow + '</span>';
+    }).join('');
+    return '<article class="defcard" id="def-' + esc(d.id) + '">'
+      + '<div class="def-top"><div class="def-main">'
+      + '<div class="def-title-row"><svg class="ic" aria-hidden="true"><use href="#i-sprout"/></svg><h3>' + esc(d.t) + '</h3>'
+      + '<span class="subj">' + esc(SUBJ_LABEL[d.s] || d.s) + '</span></div>'
+      + '<div class="gold-rule"></div>'
+      + '<p class="hi" lang="hi-Latn">' + esc(d.hi) + '</p>'
+      + (d.short ? '<div class="inshort"><span class="lab"><svg class="ic" aria-hidden="true"><use href="#i-sprout"/></svg>In Short:</span>' + esc(d.short) + '</div>' : '')
+      + '</div></div>'
+      + (steps ? '<div class="def-block"><h4><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg>How It Works?</h4><div class="flow">' + steps + '</div></div>' : '')
+      + (d.sticky ? '<div class="def-block"><svg class="sprig" aria-hidden="true"><use href="#i-sprout"/></svg><h4><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>Quick Notes</h4><div class="notes-row">'
+      + '<div class="sticky">' + esc(d.sticky) + '</div></div></div>' : '')
+      + '</article>';
+  }
+  function renderDefs(){
+    var list = state.defSubj === "all" ? DEFS : DEFS.filter(function(d){ return d.s === state.defSubj; });
+    var show = list.slice(0, state.defShown);
+    document.getElementById("def-grid").innerHTML = show.map(defCard).join("");
+    document.getElementById("def-more-row").hidden = list.length <= state.defShown;
+    document.getElementById("def-more").textContent = "Aur definitions dikhao (" + (list.length - state.defShown) + " bache)";
+  }
+  document.getElementById("def-filters").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-subj]");
+    if (!btn) return;
+    document.querySelectorAll("#def-filters button").forEach(function(b){ b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+    state.defSubj = btn.getAttribute("data-subj");
+    state.defShown = DEF_PAGE;
+    renderDefs();
+  });
+  document.getElementById("def-more").addEventListener("click", function(){
+    state.defShown += DEF_PAGE;
+    renderDefs();
+  });
+
+  /* ---------- Personal progress (per browser, localStorage) ----------
+     First visit = Day 1 (first 20 Basic words). On each NEW calendar day
+     the site is opened, the personal day advances by EXACTLY ONE — never
+     by the number of days missed — so a missed day is never skipped.
+     The same personal day drives the daily 20 words and the daily
+     3 definitions. Progress lives in this browser on this phone only. */
+  var PDAY = 1;      /* user's current personal day, 1-based */
+  var START_UTC = 0; /* UTC ms of the calendar date of the user's Day 1 */
+  function todayStr(){
+    var n = new Date();
+    return n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0");
+  }
+  function initProgress(){
+    var today = todayStr();
+    var day = 1, last = null, start = null;
+    try {
+      day = parseInt(localStorage.getItem("nv-day"), 10);
+      last = localStorage.getItem("nv-last-date");
+      start = localStorage.getItem("nv-start-date");
+    } catch (e) {}
+    if (!day || isNaN(day) || day < 1){ day = 1; last = null; start = null; }
+    if (!start) start = today;
+    if (last !== today){ if (last) day = day + 1; last = today; }
+    PDAY = day;
+    var p = start.split("-");
+    START_UTC = Date.UTC(+p[0], +p[1] - 1, +p[2]);
+    try {
+      localStorage.setItem("nv-day", String(day));
+      localStorage.setItem("nv-last-date", last);
+      localStorage.setItem("nv-start-date", start);
+    } catch (e) {}
+  }
+  function dateStrFor(dayNum){ /* dayNum is 1-based personal day */
+    return new Date(START_UTC + (dayNum - 1) * 86400000).toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  }
+
+  /* ---------- Today's 20 Words (level-wise, personal day, day navigation) ---------- */
+  var WORD_CYCLE = 337; /* ceil(6733 / 20) */
+  var dailyView = 0; /* 1-based personal day being viewed; 0 = unset */
+  function renderDaily(){
+    if (dailyView < 1 || dailyView > PDAY) dailyView = PDAY;
+    var cycle = (dailyView - 1) % WORD_CYCLE;
+    var start = cycle * 20, picks = [];
+    for (var i = 0; i < 20; i++) picks.push(LEVEL_LIST[(start + i) % LEVEL_LIST.length]);
+    document.getElementById("daily-grid").innerHTML = picks.map(wordCard).join("");
+    var past = document.getElementById("daily-past");
+    if (dailyView < PDAY){
+      past.hidden = false;
+      past.textContent = "Day " + dailyView + " · " + dateStrFor(dailyView);
+    } else past.hidden = true;
+    document.getElementById("daily-prev").disabled = dailyView <= 1;
+    document.getElementById("daily-next").disabled = dailyView >= PDAY;
+    document.getElementById("daily-today").hidden = dailyView >= PDAY;
+  }
+  document.getElementById("daily-prev").addEventListener("click", function(){ if (dailyView > 1){ dailyView--; renderDaily(); } });
+  document.getElementById("daily-next").addEventListener("click", function(){ if (dailyView < PDAY){ dailyView++; renderDaily(); } });
+  document.getElementById("daily-today").addEventListener("click", function(){ dailyView = PDAY; renderDaily(); });
+
+  /* ---------- Aaj ki 3 Definitions (basic topics first, same personal day) ---------- */
+  var DEF_DAILY = [], DEF_CYCLE = 0, defView = 0;
+  function buildDefDaily(){
+    var bySubj = { science: [], maths: [], english: [], social: [] };
+    DEFS.forEach(function(d){ if (bySubj[d.s]) bySubj[d.s].push(d); });
+    var order = ["science", "maths", "english", "social"], max = 0, k;
+    order.forEach(function(s){ if (bySubj[s].length > max) max = bySubj[s].length; });
+    DEF_DAILY = [];
+    for (k = 0; k < max; k++) order.forEach(function(s){ if (bySubj[s][k]) DEF_DAILY.push(bySubj[s][k]); });
+    DEF_CYCLE = Math.ceil(DEF_DAILY.length / 3);
+  }
+  function renderDailyDefs(){
+    if (!DEF_CYCLE) return;
+    if (defView < 1 || defView > PDAY) defView = PDAY;
+    var cycle = (defView - 1) % DEF_CYCLE;
+    var picks = DEF_DAILY.slice(cycle * 3, cycle * 3 + 3);
+    document.getElementById("daily-def-grid").innerHTML = picks.map(defCard).join("");
+    var past = document.getElementById("def-past");
+    if (defView < PDAY){
+      past.hidden = false;
+      past.textContent = "Day " + defView + " · " + dateStrFor(defView);
+    } else past.hidden = true;
+    document.getElementById("def-prev").disabled = defView <= 1;
+    document.getElementById("def-next").disabled = defView >= PDAY;
+    document.getElementById("def-today").hidden = defView >= PDAY;
+  }
+  document.getElementById("def-prev").addEventListener("click", function(){ if (defView > 1){ defView--; renderDailyDefs(); } });
+  document.getElementById("def-next").addEventListener("click", function(){ if (defView < PDAY){ defView++; renderDailyDefs(); } });
+  document.getElementById("def-today").addEventListener("click", function(){ defView = PDAY; renderDailyDefs(); });
+
+  /* ---------- Load data ---------- */
+  function fail(msg){
+    document.getElementById("result-meta").textContent = msg;
+    document.getElementById("wotd-body").innerHTML = '<p style="margin:6px 0 0">' + esc(msg) + '</p>';
+  }
+  Promise.all([
+    fetch("assets/words.json").then(function(r){ if (!r.ok) throw new Error("words"); return r.json(); }),
+    fetch("assets/definitions.json").then(function(r){ if (!r.ok) throw new Error("defs"); return r.json(); }),
+    fetch("assets/words-levels.json").then(function(r){ if (!r.ok) throw new Error("levels"); return r.json(); })
+  ]).then(function(data){
+    WORDS = data[0]; DEFS = data[1];
+    var levels = data[2];
+    for (var i = 0; i < WORDS.length; i++) WORDS[i][7] = levels[i].level;
+    LEVEL_LIST = WORDS.slice().sort(function(a, b){
+      if (a[7] !== b[7]) return a[7] - b[7];
+      var x = a[0].toLowerCase(), y = b[0].toLowerCase();
+      return x < y ? -1 : (x > y ? 1 : 0);
+    });
+    buildDefDaily();
+    initProgress();
+    renderWotd();
+    renderDaily();
+    renderDailyDefs();
+    renderWords();
+    renderDefs();
+  }).catch(function(){
+    fail("Data load nahi ho paya. Page ko dobara kholo (refresh karo).");
+  });
+})();
+</script>
+</body>
+</html>
